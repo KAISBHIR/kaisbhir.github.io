@@ -1,75 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kaïs Bhir — E-commerce Video Editor</title>
-<meta name="description" content="Kaïs Bhir — e-commerce video editor for MENA brands. Product ads, UGC and promo campaigns in Premiere Pro, with Arabic, French and English captions.">
-<meta property="og:title" content="Kaïs Bhir — E-commerce Video Editor">
+<title>Kaïs Bhir · E-commerce Video Editor</title>
+<meta name="description" content="Kaïs Bhir, e-commerce video editor for MENA brands. Product ads, UGC and promo campaigns in Premiere Pro, with Arabic, French and English captions.">
+<meta property="og:title" content="Kaïs Bhir · E-commerce Video Editor">
 <meta property="og:description" content="Scroll-stopping product ads for MENA brands. TikTok, Reels, Snapchat. Premiere Pro.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#b8f5d0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0c'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' fill='%23b8f5d0' text-anchor='middle'%3EKB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=Cairo:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=Cairo:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: professional, direct, results-minded; an editor who thinks like a performance marketer
-   IDEA: the page behaves like an ad manager's creative library: phones playing vertical ads, a timeline of one ad
-   PICTURE: three live phone mockups playing product ads with hooks, Arabic/French/English captions, price and CTA
-   COLOUR and TYPE: black and white plus mint #b8f5d0; Space Grotesk 700 + Inter, Cairo for Arabic
-   LAYOUT: hero with phones, spec-ad grid, ad anatomy timeline, deliverables, markets, workflow, contact */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0c);--bg2:light-dark(#f4f4f2,#141416);--ink:light-dark(#0b0b0c,#f4f4f2);--mut:light-dark(#5b5b60,#a2a2a8);--mint:#b8f5d0;--acc:light-dark(#0b0b0c,#b8f5d0);--line:light-dark(#e2e2de,#26262a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0c);--bg2:light-dark(#f4f4f2,#141416);--ink:light-dark(#0b0b0c,#f4f4f2);--mut:light-dark(#5b5b60,#a2a2a8);--mint:#b8f5d0;--line:light-dark(#e2e2de,#26262a);--hd:"Space Grotesk",system-ui,sans-serif;--tx:Inter,system-ui,sans-serif}
+[dir=rtl]{--hd:Cairo,sans-serif;--tx:Cairo,sans-serif}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--tx);overflow-x:clip}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.6vw,48px)}h3{font-size:20px;line-height:1.2}
-.ar{font-family:Cairo,sans-serif}
+h1,h2,h3{font-family:var(--hd);font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,48px)}h3{font-size:20px;line-height:1.25}
 a{color:inherit}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding:10px max(5vw,16px)}
-nav b{font-family:"Space Grotesk";font-size:20px;margin-right:auto}
-nav a{text-decoration:none;color:var(--mut);font-weight:500;padding:10px 0}nav a:hover{color:var(--ink)}
-nav .cta{background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:40px}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(88vh,760px)}
-.hero .l{padding:clamp(32px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
-.hero .r{background:var(--mint);display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,22px);padding:32px 16px;overflow:hidden}
-.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;border:1px solid var(--line);border-radius:40px;padding:6px 14px;align-self:flex-start;margin-bottom:22px}
-.avail i{width:8px;height:8px;border-radius:50%;background:#19c26b}
-.hero h1{font-size:clamp(40px,5.6vw,72px);letter-spacing:-.02em}
-.hero p{font-size:17px;color:var(--mut);max-width:50ch;margin:20px 0 0}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:40px;background:var(--ink);color:var(--bg);font:600 16px Inter;text-decoration:none;border:0;cursor:pointer}
+.alt{background:var(--bg2)}
+.lead{color:var(--mut);max-width:60ch;margin:10px 0 0;font-size:17px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font:700 19px "Space Grotesk";text-decoration:none;margin-inline-end:auto}
+.logo i{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#0b0b0c;color:var(--mint);font:700 14px "Space Grotesk";font-style:normal}
+nav .links{display:flex;flex-wrap:wrap;gap:4px 20px}
+nav .links a{text-decoration:none;color:var(--mut);font-weight:500;padding:10px 0}nav .links a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:40px;padding:3px}
+.lang button{min-width:40px;min-height:36px;border:0;border-radius:40px;background:none;color:var(--mut);font:600 14px var(--tx);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:40px;background:var(--ink);color:var(--bg);font:600 16px var(--tx);text-decoration:none;border:0;cursor:pointer}
 .btn.o{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-.btn:focus-visible,button:focus-visible,a:focus-visible,.card:focus-visible{outline:3px solid #19c26b;outline-offset:3px}
+.btn.m{background:var(--mint);color:#0b0b0c}
+.btn.s{min-height:44px;padding:0 16px;font-size:15px}
+:focus-visible{outline:3px solid #19c26b;outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(88vh,780px)}
+.hero .l{padding:clamp(36px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .r{background:var(--mint);display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,22px);padding:36px 16px;overflow:hidden;position:relative}
+.hero .r::before{content:"";position:absolute;inset:auto -20% -40% -20%;height:60%;background:radial-gradient(closest-side,rgba(255,255,255,.6),transparent)}
+.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;border:1px solid var(--line);border-radius:40px;padding:6px 14px;align-self:flex-start;margin-bottom:22px}
+.avail i{width:8px;height:8px;border-radius:50%;background:#19c26b;box-shadow:0 0 0 4px rgba(25,194,107,.18)}
+.hero h1{font-size:clamp(40px,5.4vw,70px);letter-spacing:-.02em}
+[dir=rtl] .hero h1{letter-spacing:0;line-height:1.25}
+.hero p{font-size:18px;color:var(--mut);max-width:50ch;margin:20px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px;border-top:1px solid var(--line);padding-top:20px}
-.kpis strong{display:block;font:700 22px "Space Grotesk"}.kpis span{font-size:14px;color:var(--mut)}
-.phone{position:relative;width:clamp(120px,13vw,200px);aspect-ratio:9/19;border-radius:28px;background:#0b0b0c;padding:7px;box-shadow:0 30px 50px -25px rgba(0,0,0,.55),inset 0 0 0 1px #333}
+.kpis strong{display:block;font:700 22px var(--hd)}.kpis span{font-size:14px;color:var(--mut)}
+.phone{position:relative;width:clamp(118px,13vw,200px);aspect-ratio:9/19;border-radius:28px;background:#0b0b0c;padding:7px;box-shadow:0 30px 50px -25px rgba(0,0,0,.55),inset 0 0 0 1px #333;flex:none}
+.phone::after{content:"";position:absolute;top:12px;left:50%;width:34%;height:12px;margin-left:-17%;border-radius:10px;background:#0b0b0c}
 .phone canvas{width:100%;height:100%;display:block;border-radius:22px;background:#111}
-.phone:nth-child(1){transform:rotate(-6deg) translateY(16px)}.phone:nth-child(3){transform:rotate(6deg) translateY(16px)}
-.phone:nth-child(2){width:clamp(140px,15vw,230px);z-index:1}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:28px}
-.head p{margin:8px 0 0;color:var(--mut);max-width:60ch}
-.filters{display:flex;flex-wrap:wrap;gap:8px}
-.filters button{min-height:44px;padding:0 16px;border-radius:40px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px Inter;cursor:pointer}
-.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:20px}
-.card{cursor:pointer;border-radius:18px;transition:transform .25s}
+.hero .phone:nth-child(1){transform:rotate(-6deg) translateY(18px)}.hero .phone:nth-child(3){transform:rotate(6deg) translateY(18px)}
+.hero .phone:nth-child(2){width:clamp(138px,15vw,232px);z-index:1}
+.plat{border-block:1px solid var(--line);padding:18px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 34px;align-items:center;justify-content:center;font:600 17px var(--hd);color:var(--mut)}
+.plat b{color:var(--ink);font:500 14px var(--tx)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:30px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 16px;border-radius:40px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px var(--tx);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lab{display:grid;grid-template-columns:minmax(0,1.1fr) auto minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.ctl{display:grid;gap:22px}.ctl label,.ctl .lb{display:block;font-weight:600;margin-bottom:8px;font-size:15px}
+select,input,textarea{font:16px var(--tx);padding:12px 14px;border-radius:10px;border:1px solid var(--line);min-height:48px;width:100%;color:var(--ink);background:var(--bg)}
+.why{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px}
+.why h3{margin-bottom:6px}.why p{margin:0;color:var(--mut)}
+.why ul{margin:14px 0 0;padding-inline-start:18px;color:var(--mut)}
+.lab .phone{width:clamp(200px,24vw,270px)}
+.ba{position:relative;max-width:900px;margin:0 auto;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#111;direction:ltr}
+.ba canvas{position:absolute;inset:0;width:100%;height:100%}
+.ba .tag{position:absolute;top:14px;font:600 13px var(--tx);background:rgba(0,0,0,.6);color:#fff;padding:4px 10px;border-radius:20px}
+.ba .tag.a{left:14px}.ba .tag.b{right:14px;background:var(--mint);color:#0b0b0c}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .bar{position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;box-shadow:0 0 12px rgba(0,0,0,.5)}
+.ba .bar::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fff;color:#0b0b0c;display:grid;place-items:center;font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:22px}
+.card{cursor:pointer;border-radius:18px;transition:transform .25s;background:none;border:0;padding:0;text-align:start;color:inherit;font:inherit}
 .card:hover{transform:translateY(-4px)}
-.card .ph9{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#111}
-.card canvas{position:absolute;inset:0;width:100%;height:100%}
+.ph9{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#111}
+.ph9 canvas{position:absolute;inset:0;width:100%;height:100%}
 .card h3{margin-top:12px}
 .meta{font-size:13px;color:var(--mut);display:flex;gap:4px 10px;flex-wrap:wrap;margin-top:4px}
-.spec{position:absolute;left:10px;top:12px;font:600 12px Inter;background:rgba(255,255,255,.92);color:#0b0b0c;padding:3px 8px;border-radius:20px;z-index:1}
-.nle{background:#0f0f11;color:#e9e9ec;border-radius:16px;padding:16px;border:1px solid #26262a}
+.spec{position:absolute;inset-inline-start:10px;top:12px;font:600 12px var(--tx);background:rgba(255,255,255,.92);color:#0b0b0c;padding:3px 8px;border-radius:20px;z-index:1}
+.nle{background:#0f0f11;color:#e9e9ec;border-radius:16px;padding:16px;border:1px solid #26262a;direction:ltr}
 .ruler,.track{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:center}
 .ruler .r{position:relative;height:22px;font-size:13px;color:#8b8b92}
 .ruler .r span{position:absolute;transform:translateX(-50%);white-space:nowrap}
-.track{margin-top:8px}.track>b{font-size:13px;color:#8b8b92;font-weight:600}
+.track{margin-top:8px}.track>b{font-size:13px;color:#8b8b92;font-weight:600;font-family:Inter}
 .lane{position:relative;height:46px;background:#1a1a1d;border-radius:6px}
-.clip{position:absolute;top:4px;bottom:4px;border-radius:5px;border:0;color:#0b0b0c;font:600 13px Inter;text-align:left;padding:0 8px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;cursor:pointer}
+.clip{position:absolute;top:4px;bottom:4px;border-radius:5px;border:0;color:#0b0b0c;font:600 13px var(--tx);padding:0 8px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;cursor:pointer}
 .clip[aria-pressed=true]{outline:2px solid #fff;outline-offset:1px}
 .wave{background:repeating-linear-gradient(90deg,#3c7d62 0 2px,#2a5946 2px 4px)!important;color:#dcf8ea!important}
 .tl{position:absolute;top:0;bottom:0;width:2px;background:#ff4d4d;pointer-events:none}
@@ -77,128 +98,282 @@ nav .cta{background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:4
 .insp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px;margin-top:20px;align-items:start}
 .insp .sec{font:700 48px "Space Grotesk";line-height:1}
 .insp p{margin:6px 0 0;color:var(--mut)}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0;border-top:1px solid var(--line)}
-.cols>div{padding:22px 22px 22px 0;border-bottom:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));border-top:1px solid var(--line)}
+.cols>div{padding:24px;padding-inline-start:0;border-bottom:1px solid var(--line)}
 .cols p{color:var(--mut);margin:8px 0 0;font-size:15px}
-.mk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tools span{border:1px solid var(--line);padding:6px 12px;border-radius:40px;font-size:14px}
+.tools span:first-child{background:var(--mint);color:#0b0b0c;border-color:var(--mint);font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,60px);align-items:start}
 table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{text-align:left;padding:12px 10px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th,td{text-align:start;padding:12px 10px;padding-inline-start:0;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-weight:600;color:var(--mut);font-size:13px}
-.steps{list-style:none;padding:0;margin:0;display:grid;gap:0}
-.steps li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
-.steps time{font:700 18px "Space Grotesk";white-space:nowrap}
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pack{border:1px solid var(--line);border-radius:18px;padding:24px;background:var(--bg);display:flex;flex-direction:column}
+.pack.hot{background:#0b0b0c;color:#f4f4f2;border-color:#0b0b0c}
+.pack.hot .pm{color:#a2a2a8}
+.pack .pr{font:700 40px "Space Grotesk";margin:10px 0 2px;white-space:nowrap}
+.pack .pm{color:var(--mut);font-size:14px}
+.pack ul{padding-inline-start:18px;margin:16px 0 20px;flex:1}
+.pack .btn{align-self:flex-start}.pack.hot .btn{background:var(--mint);color:#0b0b0c}
+.est{margin-top:28px;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;background:var(--bg)}
+.est .row{margin-bottom:18px}.est .row:last-child{margin-bottom:0}
+input[type=range]{padding:0;min-height:44px;accent-color:#0b0b0c;border:0;background:none}
+.ck{display:flex;flex-wrap:wrap;gap:8px}
+.ck label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:40px;cursor:pointer;font-weight:500}
+.ck input{width:18px;height:18px;min-height:0;accent-color:#0b0b0c}
+.tot{background:var(--mint);color:#0b0b0c;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.tot .big{font:700 clamp(40px,6vw,60px) "Space Grotesk";line-height:1;white-space:nowrap}
+.tot .btn{margin-top:10px;background:#0b0b0c;color:#fff}
+.steps{list-style:none;padding:0;margin:0}
+.steps li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.steps time{font:700 18px var(--hd);white-space:nowrap}
 .steps p{margin:2px 0 0;color:var(--mut);font-size:15px}
-.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tools span{border:1px solid var(--line);padding:6px 12px;border-radius:40px;font-size:14px}
-.tools span.main{background:var(--mint);color:#0b0b0c;border-color:var(--mint);font-weight:600}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:18px 0;font:600 18px var(--hd);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:24px;line-height:1}details[open] summary::after{content:"–"}
+details p{margin:0 0 18px;color:var(--mut);max-width:70ch}
 .contact{background:var(--mint);color:#0b0b0c}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
 .contact h2{font-size:clamp(40px,6vw,72px)}
-.contact dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:20px 0 0}.contact dt{font-weight:600}.contact dd{margin:0}
+.contact dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:22px 0 0}.contact dt{font-weight:600}.contact dd{margin:0}
+.contact input,.contact textarea,.contact select{background:#fff;color:#0b0b0c;border-color:rgba(0,0,0,.15)}
 form{display:grid;gap:10px}
-input,textarea,select{font:16px Inter;padding:12px 14px;border-radius:10px;border:1px solid rgba(0,0,0,.15);min-height:48px;width:100%;color:#0b0b0c;background:#fff}
-form .btn{background:#0b0b0c;color:#fff;justify-self:start}
-.note{font-size:13px;margin-top:4px}
-footer{font-size:13px;color:var(--mut)}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-dialog{border:0;border-radius:18px;padding:0;width:min(820px,94vw);background:var(--bg);color:var(--ink)}
+.fbtns{display:flex;flex-wrap:wrap;gap:10px}
+.contact .btn{background:#0b0b0c;color:#fff}.contact .btn.o{background:transparent;color:#0b0b0c;border-color:#0b0b0c}
+.note{font-size:13px}
+footer{font-size:14px;color:var(--mut)}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+dialog{border:0;border-radius:18px;padding:0;width:min(860px,94vw);max-height:92vh;background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:rgba(0,0,0,.8)}
-.dg{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr)}
-.dg .ph9{position:relative;aspect-ratio:9/16;background:#111}.dg canvas{position:absolute;inset:0;width:100%;height:100%}
-.dg .txt{padding:24px}.dg ul{padding-left:18px;color:var(--mut);margin:12px 0 0}
-dialog .x{position:absolute;right:10px;top:10px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg2);color:var(--ink);font-size:22px;cursor:pointer}
-@media(max-width:900px){.hero,.mk,.contact .wrap,.insp{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.hero .r{order:-1;padding:28px 8px 40px}}
-@media(max-width:600px){.dg{grid-template-columns:minmax(0,1fr)}.dg .ph9{max-height:60vh;aspect-ratio:auto;height:60vh}.ruler,.track{grid-template-columns:36px minmax(0,1fr)}.lanes{--g:46px}.clip{font-size:0;padding:0}.kpis{grid-template-columns:minmax(0,1fr)}.ruler .r span:nth-child(even){display:none}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.dg{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr)}
+.dg .ph9{border-radius:0}
+.dg .txt{padding:26px;overflow:auto}.dg ul,.dg ol{padding-inline-start:18px;color:var(--mut);margin:8px 0 0}
+.dg h4{margin:18px 0 0;font:600 15px var(--tx)}
+dialog .x{position:absolute;inset-inline-end:10px;top:10px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg2);color:var(--ink);font-size:22px;cursor:pointer}
+@media(max-width:980px){.lab{grid-template-columns:minmax(0,1fr) auto}.lab .why{grid-column:1/-1}.packs{grid-template-columns:minmax(0,1fr)}.est{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.hero,.two,.contact .wrap,.insp{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.hero .r{order:-1;padding:28px 8px 44px}nav .links{display:none}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.lab .phone{margin:0 auto}.dg{grid-template-columns:minmax(0,1fr)}.dg .ph9{height:56vh;aspect-ratio:auto}.ruler,.track{grid-template-columns:36px minmax(0,1fr)}.lanes{--g:46px}.clip{font-size:0;padding:0}.kpis{grid-template-columns:minmax(0,1fr)}.ruler .r span:nth-child(even){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Kaïs Bhir</b><a href="#work">Work</a><a href="#anatomy">Ad anatomy</a><a href="#services">Services</a><a href="#process">Process</a><a class="cta" href="#contact">Hire me</a></div></nav>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><i>KB</i>Kaïs Bhir</a>
+  <div class="links"><a href="#work" data-t="n1"></a><a href="#lab" data-t="n2"></a><a href="#pricing" data-t="n3"></a><a href="#faq" data-t="n4"></a></div>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="fr">FR</button><button data-l="ar">ع</button></div>
+  <a class="btn s" href="#contact" data-t="n5"></a>
+</div></nav>
 
-<header class="hero">
+<header class="hero" id="top">
   <div class="l">
-    <span class="avail"><i></i>Available for freelance & full-time</span>
-    <h1>E-commerce video editor for MENA brands.</h1>
-    <p>I edit scroll-stopping product ads in Premiere Pro: UGC, product demos and promo campaigns for TikTok, Instagram Reels and Snapchat. Hooks in the first two seconds, captions in Arabic, French and English, built to sell.</p>
-    <div class="btns"><a class="btn" href="#work">View ads</a><a class="btn o" href="#contact">Get a quote</a></div>
-    <div class="kpis"><div><strong>Premiere Pro</strong><span>main editing tool</span></div><div><strong>AR · FR · EN</strong><span>captions & versions</span></div><div><strong>24–48h</strong><span>turnaround, 15s ad</span></div></div>
+    <span class="avail"><i></i><span data-t="h0"></span></span>
+    <h1 data-t="h1"></h1>
+    <p data-t="h2"></p>
+    <div class="btns"><a class="btn" href="#work" data-t="h3"></a><a class="btn o" href="#pricing" data-t="h4"></a></div>
+    <div class="kpis"><div><strong>Premiere Pro</strong><span data-t="k1"></span></div><div><strong>AR · FR · EN</strong><span data-t="k2"></span></div><div><strong>24–48h</strong><span data-t="k3"></span></div></div>
   </div>
-  <div class="r" aria-label="Sample ads playing"><div class="phone"><canvas data-a="2"></canvas></div><div class="phone"><canvas data-a="0"></canvas></div><div class="phone"><canvas data-a="3"></canvas></div></div>
+  <div class="r"><div class="phone"><canvas data-a="2"></canvas></div><div class="phone"><canvas data-a="0"></canvas></div><div class="phone"><canvas data-a="3"></canvas></div></div>
 </header>
+<div class="plat"><b data-t="pl"></b><span>TikTok</span><span>Instagram Reels</span><span>Snapchat</span><span>Facebook</span><span>YouTube Shorts</span><span>Noon</span><span>Amazon</span></div>
 
 <section class="band" id="work"><div class="wrap">
-  <div class="head"><div><h2>Spec ads</h2><p>Practice campaigns for fictional brands, edited to real platform specs. Click any ad for the brief and the editing decisions.</p></div><div class="filters" id="f"></div></div>
+  <div class="head"><div><h2 data-t="w1"></h2><p class="lead" data-t="w2"></p></div><div class="chips" id="f"></div></div>
   <div class="grid" id="grid"></div>
 </div></section>
 
-<section class="band" id="anatomy" style="background:var(--bg2)"><div class="wrap">
-  <div class="head"><div><h2>Anatomy of a 15-second ad</h2><p>How I structure every product ad on the Premiere Pro timeline. Click a clip to see why it's there.</p></div></div>
+<section class="band alt" id="lab"><div class="wrap">
+  <div class="head"><div><h2 data-t="l1"></h2><p class="lead" data-t="l2"></p></div></div>
+  <div class="lab">
+    <div class="ctl">
+      <div><label for="lp" data-t="l3"></label><select id="lp"></select></div>
+      <div><span class="lb" data-t="l4"></span><div class="chips" id="ls"></div></div>
+      <div><span class="lb" data-t="l5"></span><div class="chips" id="ll"></div></div>
+    </div>
+    <div class="phone"><canvas id="labc"></canvas></div>
+    <div class="why" id="why"></div>
+  </div>
+</div></section>
+
+<section class="band" id="grade"><div class="wrap">
+  <div class="head"><div><h2 data-t="b1"></h2><p class="lead" data-t="b2"></p></div></div>
+  <div class="ba"><canvas id="bac"></canvas><span class="tag a" data-t="b3"></span><span class="tag b" data-t="b4"></span><div class="bar" id="bar"></div><input type="range" id="bai" min="0" max="100" value="50" aria-label="Before / after"></div>
+</div></section>
+
+<section class="band alt" id="anatomy"><div class="wrap">
+  <div class="head"><div><h2 data-t="a1"></h2><p class="lead" data-t="a2"></p></div></div>
   <div class="nle"><div class="ruler"><span></span><div class="r" id="ruler"></div></div><div class="lanes" id="lanes"></div></div>
   <div class="insp" id="insp"></div>
 </div></section>
 
 <section class="band" id="services"><div class="wrap">
-  <h2 style="margin-bottom:28px">What I deliver</h2>
-  <div class="cols">
-    <div><h3>UGC ad editing</h3><p>Creator footage cut into tight ads: hook, problem, demo, proof, offer. Multiple hook variations for A/B testing.</p></div>
-    <div><h3>Product videos</h3><p>Clean product demos and unboxings for ads, product pages and marketplaces like Noon and Amazon.</p></div>
-    <div><h3>Promo campaigns</h3><p>Ramadan, Eid, White Friday and 11.11 cut-downs with price, countdown and offer graphics.</p></div>
-    <div><h3>Captions & versions</h3><p>Animated subtitles in Arabic (RTL), French and English. One edit exported as 9:16, 1:1 and 16:9.</p></div>
+  <h2 style="margin-bottom:28px" data-t="s0"></h2>
+  <div class="cols"><div><h3 data-t="s1"></h3><p data-t="s2"></p></div><div><h3 data-t="s3"></h3><p data-t="s4"></p></div><div><h3 data-t="s5"></h3><p data-t="s6"></p></div><div><h3 data-t="s7"></h3><p data-t="s8"></p></div></div>
+  <div class="tools"><span>Adobe Premiere Pro</span><span>After Effects</span><span>Photoshop</span><span>Essential Graphics</span><span>CapCut</span><span>Frame.io</span><span>ElevenLabs</span><span>Topaz Video</span></div>
+</div></section>
+
+<section class="band alt"><div class="wrap two">
+  <div><h2 data-t="m1"></h2><p class="lead" data-t="m2"></p></div>
+  <table><thead><tr><th data-t="m3"></th><th data-t="m4"></th><th data-t="m5"></th></tr></thead><tbody id="mk"></tbody></table>
+</div></section>
+
+<section class="band" id="pricing"><div class="wrap">
+  <div class="head"><div><h2 data-t="p1"></h2><p class="lead" data-t="p2"></p></div></div>
+  <div class="packs" id="packs"></div>
+  <div class="est">
+    <div>
+      <div class="row"><label for="ea"><span data-t="e1"></span>: <b id="eav"></b></label><input type="range" id="ea" min="1" max="30" value="8"></div>
+      <div class="row"><span class="lb" data-t="e2" style="display:block;font-weight:600;margin-bottom:8px"></span><div class="ck" id="elang"></div></div>
+      <div class="row"><span class="lb" data-t="e3" style="display:block;font-weight:600;margin-bottom:8px"></span><div class="ck" id="efmt"></div></div>
+      <div class="row ck"><label><input type="checkbox" id="erush"><span data-t="e4"></span></label></div>
+    </div>
+    <div class="tot"><span data-t="e5"></span><span class="big" id="etot"></span><span id="eper"></span><a class="btn" href="#contact" id="ego" data-t="e6"></a></div>
   </div>
-  <div class="tools"><span class="main">Adobe Premiere Pro</span><span>After Effects</span><span>Photoshop</span><span>CapCut</span><span>Essential Graphics templates</span><span>Auto-captions + manual Arabic sync</span><span>AI voiceover & upscaling</span><span>Frame.io review</span></div>
 </div></section>
 
-<section class="band" style="background:var(--bg2)"><div class="wrap mk">
-  <div><h2>Built for MENA buyers</h2><p style="color:var(--mut);max-width:46ch">Gulf shoppers, Maghreb shoppers and Egyptian shoppers don't respond to the same ad. I adapt language, pacing, currency and offer to each market, including cash-on-delivery messaging where it matters.</p></div>
-  <table>
-    <thead><tr><th>Market</th><th>Language in ad</th><th>Main platforms</th></tr></thead>
-    <tbody>
-      <tr><td>Saudi Arabia</td><td>Arabic, Khaleeji tone</td><td>Snapchat, TikTok</td></tr>
-      <tr><td>UAE</td><td>Arabic + English</td><td>Instagram, TikTok</td></tr>
-      <tr><td>Egypt</td><td>Egyptian Arabic</td><td>Facebook, TikTok</td></tr>
-      <tr><td>Morocco · Algeria · Tunisia</td><td>Darija + French</td><td>Facebook, Instagram</td></tr>
-    </tbody>
-  </table>
+<section class="band alt" id="process"><div class="wrap two">
+  <div><h2 data-t="r1"></h2><p class="lead" data-t="r2"></p></div>
+  <ol class="steps" id="steps"></ol>
 </div></section>
 
-<section class="band" id="process"><div class="wrap mk">
-  <div><h2>From footage to ad</h2><p style="color:var(--mut);max-width:46ch">Send the raw clips and the product link. You get a first cut fast, then revisions until it's right.</p></div>
-  <ol class="steps">
-    <li><time>Hour 0</time><div><h3>Brief</h3><p>Product, audience, market, offer and the platform the ad runs on.</p></div></li>
-    <li><time>Hour 4</time><div><h3>Hooks first</h3><p>Three hook options for the first 2 seconds, before cutting the rest.</p></div></li>
-    <li><time>Hour 24</time><div><h3>First cut</h3><p>Full edit with music, captions and offer card, shared for review.</p></div></li>
-    <li><time>Hour 48</time><div><h3>Final + versions</h3><p>Two rounds of revisions, then exports in 9:16, 1:1, 16:9 and each language.</p></div></li>
-  </ol>
+<section class="band" id="faq"><div class="wrap two">
+  <div><h2 data-t="q0"></h2></div>
+  <div id="faql"></div>
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap">
-  <div><h2>Let's make ads that sell.</h2><p>Tell me about your store and products. I reply within a day.</p>
-    <dl><dt>Based in</dt><dd>Tunisia · working remotely across MENA</dd><dt>Languages</dt><dd>Arabic, French, English</dd><dt>Email</dt><dd>your-email-here</dd></dl></div>
-  <form id="frm"><input id="nm" placeholder="Your name / store" aria-label="Your name or store" required><input id="em" type="email" placeholder="Email" aria-label="Email" required><select id="tp" aria-label="Project type"><option>UGC ad editing</option><option>Product video</option><option>Promo campaign</option><option>Full-time role</option></select><textarea id="msg" rows="3" placeholder="Products, market, number of ads per month" aria-label="Project details"></textarea><button class="btn">Send request</button><div class="note" id="out">Form not connected yet: use the email.</div></form>
+  <div><h2 data-t="c1"></h2><p data-t="c2"></p>
+    <dl><dt data-t="c3"></dt><dd data-t="c4"></dd><dt data-t="c5"></dt><dd>العربية · Français · English</dd><dt>Email</dt><dd id="cmail"></dd><dt>WhatsApp</dt><dd id="cwa"></dd></dl></div>
+  <form id="frm">
+    <input id="nm" required data-tp="f1"><input id="em" type="email" required data-tp="f2">
+    <select id="tp"></select>
+    <textarea id="msg" rows="4" data-tp="f3"></textarea>
+    <div class="fbtns"><button class="btn" data-t="f4"></button><button type="button" class="btn o" id="fwa">WhatsApp</button></div>
+    <div class="note" data-t="f5"></div>
+  </form>
 </div></section>
 
-<footer class="band"><div class="wrap"><span>© 2026 Kaïs Bhir · E-commerce video editing</span><span>Brands shown are fictional spec work.</span></div></footer>
+<footer class="band"><div class="wrap"><span>© 2026 Kaïs Bhir</span><span data-t="ft"></span></div></footer>
 
 <dialog id="dlg"><button class="x" id="dx" aria-label="Close">×</button><div class="dg"><div class="ph9"><canvas id="dc"></canvas></div><div class="txt" id="dt"></div></div></dialog>
 
 <script>
 {
+/* ===== EDIT THESE ===== */
+const CONTACT={email:"",whatsapp:""}; // e.g. email:"you@gmail.com", whatsapp:"21612345678" (country code, no +)
+const PRICE={base:25,lang:6,fmt:4,rush:.3,cur:"$"}; // per 15s ad, USD
+/* ====================== */
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-// a: product shape, c: colours [bg1,bg2,product,accent], hook/b1/b2 captions, price, cta, rtl
+const T={
+en:{n1:"Work",n2:"Hook lab",n3:"Pricing",n4:"FAQ",n5:"Hire me",h0:"Available for freelance & full-time",h1:"E-commerce video editor for MENA brands.",h2:"I edit product ads that stop the scroll and sell: UGC, product demos and promo campaigns for TikTok, Reels and Snapchat, in Premiere Pro, with captions in Arabic, French and English.",h3:"See the ads",h4:"Get a price",k1:"main editing tool",k2:"captions & versions",k3:"for a 15s ad",pl:"Edited for",
+w1:"Spec ads",w2:"Practice campaigns for fictional brands, edited to real platform specs. Open any ad for the brief, the hook variations and the editing decisions.",all:"All",UGC:"UGC",Product:"Product",Promo:"Promo",spec:"Spec ad",
+l1:"Hook lab",l2:"The first two seconds decide everything. Pick a product, a hook style and a language: the ad rebuilds itself live. This is how I test hooks before cutting.",l3:"Product",l4:"Hook style",l5:"Language",
+sq:"Question",sp:"Problem",so:"Offer first",ss:"Curiosity",
+wq:["Why a question works","A question makes the viewer answer in their head, so they stay for the reply. Best for products that solve a clear need."],wp:["Why a problem works","Naming a frustration they already feel builds instant recognition. Best for skincare, tech accessories and home products."],wo:["Why offer-first works","For warm audiences and sales periods (Ramadan, White Friday), leading with the discount is the fastest path to the click."],ws:["Why curiosity works","An open loop makes people wait for the reveal. Strong for new launches and products with a visual 'wow' moment."],
+wl:["Product on screen in under 1 second","Captions sized for muted viewing","Price and CTA held for 3 seconds"],
+b1:"Raw footage vs. final edit",b2:"Drag across the frame. Same clip: flat phone footage on one side, my grade, framing, captions and offer card on the other.",b3:"Raw",b4:"Edited",
+a1:"Anatomy of a 15-second ad",a2:"The structure behind every ad I cut, as it sits on my Premiere Pro timeline. Click a clip to see why it's there.",
+s0:"What I deliver",s1:"UGC ad editing",s2:"Creator footage cut into tight ads: hook, problem, demo, proof, offer. Several hook versions for A/B testing.",s3:"Product videos",s4:"Clean demos and unboxings for ads, product pages and marketplaces like Noon and Amazon.",s5:"Promo campaigns",s6:"Ramadan, Eid, White Friday and 11.11 cut-downs with price, countdown and offer graphics.",s7:"Captions & versions",s8:"Animated subtitles in Arabic (right-to-left), French and English. One edit exported in 9:16, 1:1 and 16:9.",
+m1:"Built for MENA buyers",m2:"Gulf, Egyptian and Maghreb shoppers don't respond to the same ad. I adapt language, pacing, currency and offer to each market, including cash-on-delivery messaging where it matters.",m3:"Market",m4:"Language in the ad",m5:"Main platforms",
+p1:"Simple pricing",p2:"Clear prices per ad, cheaper the more you order. Use the estimator for your exact needs.",
+e1:"Ads per month",e2:"Caption languages",e3:"Formats",e4:"Rush delivery (24h)",e5:"Estimated total",e6:"Send me this brief",per:"per ad",
+r1:"From footage to ad",r2:"Send the raw clips and the product link. You get a first cut fast, then revisions until it's right.",
+q0:"Questions",c1:"Let's make ads that sell.",c2:"Tell me about your store and your products. I reply within a day.",c3:"Based in",c4:"Tunisia · working remotely across MENA",c5:"Languages",
+f1:"Your name or store",f2:"Email",f3:"Products, market, number of ads per month",f4:"Send by email",f5:"Opens your email app or WhatsApp with the message ready.",ft:"Brands shown are fictional spec work.",
+dB:"Brief",dH:"Hook variations",dD:"Editing decisions",dL:"Deliverables",dT:"Edited in Adobe Premiere Pro.",nocontact:"Contact details coming soon."},
+fr:{n1:"Projets",n2:"Labo hooks",n3:"Tarifs",n4:"FAQ",n5:"Me recruter",h0:"Disponible en freelance et à temps plein",h1:"Monteur vidéo e-commerce pour les marques MENA.",h2:"Je monte des publicités produit qui arrêtent le scroll et qui vendent : UGC, démos produit et campagnes promo pour TikTok, Reels et Snapchat, sur Premiere Pro, sous-titrées en arabe, français et anglais.",h3:"Voir les pubs",h4:"Obtenir un tarif",k1:"logiciel de montage",k2:"sous-titres et versions",k3:"pour une pub de 15 s",pl:"Monté pour",
+w1:"Pubs spec",w2:"Campagnes d'entraînement pour des marques fictives, montées aux vrais formats des plateformes. Ouvrez une pub pour voir le brief, les variantes de hook et les choix de montage.",all:"Tout",UGC:"UGC",Product:"Produit",Promo:"Promo",spec:"Pub spec",
+l1:"Labo hooks",l2:"Les deux premières secondes décident de tout. Choisissez un produit, un style de hook et une langue : la pub se reconstruit en direct. C'est comme ça que je teste les hooks avant de monter.",l3:"Produit",l4:"Style de hook",l5:"Langue",
+sq:"Question",sp:"Problème",so:"Offre d'abord",ss:"Curiosité",
+wq:["Pourquoi une question","Une question pousse le spectateur à répondre dans sa tête, donc il reste pour la réponse. Idéal pour les produits qui règlent un besoin clair."],wp:["Pourquoi un problème","Nommer une frustration déjà ressentie crée une reconnaissance immédiate. Idéal pour la beauté, la tech et la maison."],wo:["Pourquoi l'offre d'abord","Pour les audiences chaudes et les périodes de soldes (Ramadan, White Friday), annoncer la remise est le chemin le plus court vers le clic."],ws:["Pourquoi la curiosité","Une boucle ouverte fait attendre la révélation. Efficace pour les lancements et les produits avec un effet « wow »."],
+wl:["Produit à l'écran en moins d'1 seconde","Sous-titres lisibles sans le son","Prix et CTA affichés 3 secondes"],
+b1:"Rush brut vs montage final",b2:"Faites glisser sur l'image. Même plan : rush de téléphone plat d'un côté, mon étalonnage, cadrage, sous-titres et offre de l'autre.",b3:"Brut",b4:"Monté",
+a1:"Anatomie d'une pub de 15 secondes",a2:"La structure de chaque pub que je monte, telle qu'elle est sur ma timeline Premiere Pro. Cliquez sur un clip pour comprendre son rôle.",
+s0:"Ce que je livre",s1:"Montage UGC",s2:"Rushs de créateurs transformés en pubs serrées : hook, problème, démo, preuve, offre. Plusieurs hooks pour l'A/B testing.",s3:"Vidéos produit",s4:"Démos et unboxings propres pour les pubs, les fiches produit et les marketplaces comme Noon et Amazon.",s5:"Campagnes promo",s6:"Déclinaisons Ramadan, Aïd, White Friday et 11.11 avec prix, compte à rebours et visuels d'offre.",s7:"Sous-titres et versions",s8:"Sous-titres animés en arabe (de droite à gauche), français et anglais. Un montage exporté en 9:16, 1:1 et 16:9.",
+m1:"Pensé pour les acheteurs MENA",m2:"Les acheteurs du Golfe, d'Égypte et du Maghreb ne réagissent pas à la même pub. J'adapte la langue, le rythme, la devise et l'offre à chaque marché, y compris le paiement à la livraison quand il compte.",m3:"Marché",m4:"Langue de la pub",m5:"Plateformes principales",
+p1:"Des tarifs simples",p2:"Un prix clair par pub, dégressif selon le volume. Utilisez l'estimateur pour votre besoin exact.",
+e1:"Pubs par mois",e2:"Langues des sous-titres",e3:"Formats",e4:"Livraison express (24 h)",e5:"Total estimé",e6:"M'envoyer ce brief",per:"par pub",
+r1:"Des rushs à la pub",r2:"Envoyez les rushs et le lien du produit. Vous recevez un premier montage rapidement, puis des retouches jusqu'à ce que ce soit parfait.",
+q0:"Questions",c1:"Faisons des pubs qui vendent.",c2:"Parlez-moi de votre boutique et de vos produits. Je réponds sous 24 h.",c3:"Basé à",c4:"Tunisie · en remote dans toute la région MENA",c5:"Langues",
+f1:"Votre nom ou boutique",f2:"E-mail",f3:"Produits, marché, nombre de pubs par mois",f4:"Envoyer par e-mail",f5:"Ouvre votre messagerie ou WhatsApp avec le message prêt.",ft:"Les marques présentées sont des projets spec fictifs.",
+dB:"Brief",dH:"Variantes de hook",dD:"Choix de montage",dL:"Livrables",dT:"Monté sur Adobe Premiere Pro.",nocontact:"Coordonnées bientôt disponibles."},
+ar:{n1:"الأعمال",n2:"مختبر الهوك",n3:"الأسعار",n4:"الأسئلة",n5:"وظّفني",h0:"متاح للعمل الحر والدوام الكامل",h1:"مونتير فيديو للتجارة الإلكترونية لعلامات الشرق الأوسط وشمال أفريقيا.",h2:"أمنتج إعلانات منتجات توقف التمرير وتبيع: فيديوهات UGC، عروض المنتجات وحملات التخفيضات لتيك توك وريلز وسناب شات، على بريمير برو، مع ترجمة بالعربية والفرنسية والإنجليزية.",h3:"شاهد الإعلانات",h4:"اطلب سعراً",k1:"برنامج المونتاج",k2:"ترجمة ونسخ",k3:"لإعلان 15 ثانية",pl:"مُعدّ لـ",
+w1:"إعلانات تجريبية",w2:"حملات تدريبية لعلامات تجارية خيالية، مُمنتجة حسب مقاسات المنصات الحقيقية. افتح أي إعلان لترى الملخص ونسخ الهوك وقرارات المونتاج.",all:"الكل",UGC:"UGC",Product:"منتج",Promo:"عروض",spec:"إعلان تجريبي",
+l1:"مختبر الهوك",l2:"أول ثانيتين تحسم كل شيء. اختر منتجاً وأسلوب هوك ولغة: الإعلان يُعاد بناؤه مباشرة. هكذا أختبر الهوك قبل المونتاج.",l3:"المنتج",l4:"أسلوب الهوك",l5:"اللغة",
+sq:"سؤال",sp:"مشكلة",so:"العرض أولاً",ss:"فضول",
+wq:["لماذا السؤال","السؤال يجعل المشاهد يجيب في ذهنه، فيبقى لسماع الجواب. الأفضل للمنتجات التي تحل حاجة واضحة."],wp:["لماذا المشكلة","ذكر إحباط يعيشه المشاهد يخلق تعرّفاً فورياً. الأفضل للعناية بالبشرة والإلكترونيات ومنتجات البيت."],wo:["لماذا العرض أولاً","للجمهور الدافئ ومواسم التخفيضات (رمضان، الجمعة البيضاء)، البدء بالخصم أسرع طريق للنقرة."],ws:["لماذا الفضول","الحلقة المفتوحة تجعل الناس ينتظرون الكشف. قوية للإطلاقات الجديدة والمنتجات ذات لحظة الإبهار."],
+wl:["المنتج على الشاشة في أقل من ثانية","ترجمة مقروءة بدون صوت","السعر وزر الشراء لمدة 3 ثوانٍ"],
+b1:"لقطة خام مقابل المونتاج النهائي",b2:"اسحب على الصورة. نفس اللقطة: تصوير هاتف باهت من جهة، ومن الجهة الأخرى تلويني والكادر والترجمة وبطاقة العرض.",b3:"خام",b4:"بعد المونتاج",
+a1:"تشريح إعلان من 15 ثانية",a2:"البنية وراء كل إعلان أمنتجه، كما تظهر على خط الزمن في بريمير برو. اضغط على أي مقطع لتعرف دوره.",
+s0:"ما أقدّمه",s1:"مونتاج إعلانات UGC",s2:"لقطات صناع المحتوى تتحول لإعلانات مركّزة: هوك، مشكلة، عرض، دليل، عرض سعر. عدة نسخ هوك لاختبار A/B.",s3:"فيديوهات المنتجات",s4:"عروض وفتح علب نظيفة للإعلانات وصفحات المنتجات ومنصات مثل نون وأمازون.",s5:"حملات التخفيضات",s6:"نسخ رمضان والعيد والجمعة البيضاء و11.11 مع السعر والعد التنازلي ورسوم العرض.",s7:"الترجمة والنسخ",s8:"ترجمة متحركة بالعربية والفرنسية والإنجليزية. مونتاج واحد بمقاسات 9:16 و1:1 و16:9.",
+m1:"مصمم لمشتري المنطقة",m2:"المشتري في الخليج ومصر والمغرب العربي لا يتفاعل مع نفس الإعلان. أكيّف اللغة والإيقاع والعملة والعرض لكل سوق، بما فيها الدفع عند الاستلام حين يهم.",m3:"السوق",m4:"لغة الإعلان",m5:"المنصات الرئيسية",
+p1:"أسعار واضحة",p2:"سعر واضح لكل إعلان، وأرخص كلما طلبت أكثر. استعمل الحاسبة لاحتياجك بالضبط.",
+e1:"إعلانات في الشهر",e2:"لغات الترجمة",e3:"المقاسات",e4:"تسليم مستعجل (24 ساعة)",e5:"المجموع التقديري",e6:"أرسل لي هذا الطلب",per:"للإعلان",
+r1:"من اللقطات إلى الإعلان",r2:"أرسل اللقطات الخام ورابط المنتج. تستلم أول نسخة بسرعة، ثم تعديلات حتى تكون مثالية.",
+q0:"أسئلة شائعة",c1:"لنصنع إعلانات تبيع.",c2:"حدثني عن متجرك ومنتجاتك. أرد خلال يوم.",c3:"المقر",c4:"تونس · عن بُعد في كامل المنطقة",c5:"اللغات",
+f1:"اسمك أو اسم المتجر",f2:"البريد الإلكتروني",f3:"المنتجات، السوق، عدد الإعلانات في الشهر",f4:"أرسل بالبريد",f5:"يفتح بريدك أو واتساب والرسالة جاهزة.",ft:"العلامات المعروضة أعمال تجريبية خيالية.",
+dB:"الملخص",dH:"نسخ الهوك",dD:"قرارات المونتاج",dL:"التسليمات",dT:"مُمنتج على Adobe Premiere Pro.",nocontact:"معلومات التواصل قريباً."}};
+const MK={sa:["Saudi Arabia","Arabie saoudite","السعودية"],ae:["UAE","Émirats","الإمارات"],kw:["Kuwait","Koweït","الكويت"],ma:["Morocco","Maroc","المغرب"],tn:["Tunisia","Tunisie","تونس"],eg:["Egypt","Égypte","مصر"],fr:["France","France","فرنسا"],dz:["Algeria","Algérie","الجزائر"]};
+const MKT=[["sa","Arabic, Khaleeji tone|Arabe, ton khaliji|عربي، لهجة خليجية","Snapchat, TikTok"],["ae","Arabic + English|Arabe + anglais|عربي + إنجليزي","Instagram, TikTok"],["eg","Egyptian Arabic|Arabe égyptien|عامية مصرية","Facebook, TikTok"],["ma dz tn","Darija + French|Darija + français|دارجة + فرنسية","Facebook, Instagram"]];
 const ADS=[
- {n:"Oud Noir — perfume",m:"Saudi Arabia",k:"Product",f:"9:16 · Snapchat",d:"0:15",p:"bottle",c:["#1a1208","#4a3214","#c9a24a","#f5d68a"],hook:"عطر يدوم 24 ساعة",b1:"عود فاخر",b2:"هدية مثالية",price:"189 ر.س",cta:"اطلب الآن",rtl:1,brief:"Luxury oud launch for Saudi Snapchat.",dec:["Gold light sweep on the bottle in the first second","Arabic captions set right-to-left, large and centred","Price and CTA held on screen for the last 3 seconds"]},
- {n:"Glow C — serum",m:"UAE",k:"UGC",f:"9:16 · TikTok",d:"0:20",p:"dropper",c:["#fde4d0","#f6b48a","#f08a3c","#0b0b0c"],hook:"Glow in 7 days?",b1:"Vitamin C 15%",b2:"Dermatologist tested",price:"AED 129",cta:"Shop now",brief:"Creator-style skincare ad, English-first for the UAE.",dec:["Question hook straight to camera","Before/after split at second 8","Animated word-by-word captions"]},
- {n:"Noor — abaya collection",m:"Saudi Arabia · Kuwait",k:"Promo",f:"9:16 · Instagram Reels",d:"0:15",p:"abaya",c:["#efe7dc","#cdbfae","#1d1b1a","#8c6a3d"],hook:"تشكيلة رمضان",b1:"قماش ناعم",b2:"مقاسات لكل الأجسام",price:"-30%",cta:"تسوقي الآن",rtl:1,brief:"Ramadan collection drop with a discount.",dec:["Cuts on the beat of a soft nasheed-style track","Fabric close-ups slowed to 50%","Offer badge animated in at 12s"]},
- {n:"Stride — running shoe",m:"Morocco",k:"Product",f:"9:16 · Facebook",d:"0:12",p:"shoe",c:["#e8f3ff","#a8cffa","#ff4d4d","#0b0b0c"],hook:"Léger comme l'air",b1:"Semelle amortie",b2:"Livraison gratuite",price:"499 DH",cta:"Paiement à la livraison",brief:"Sneaker ad in French for Moroccan COD buyers.",dec:["Product rotates in on a speed ramp","Free delivery and cash on delivery stated twice","Short 12s cut for Facebook feed"]},
- {n:"Barka — Ramadan dates box",m:"Tunisia",k:"Promo",f:"1:1 + 9:16 · Facebook",d:"0:15",p:"box",c:["#2a1a10","#5a3520","#c98a3a","#f3e2b8"],hook:"هدية رمضان",b1:"دقلة نور",b2:"توصيل لكل الولايات",price:"65 DT",cta:"اطلب توا",rtl:1,brief:"Gift box promo for Tunisian shoppers, ordering by Messenger.",dec:["Warm grade to match the evening iftar mood","Tunisian dialect on the CTA","Square version for the Facebook feed"]},
- {n:"Pulse — wireless earbuds",m:"Egypt",k:"UGC",f:"9:16 · TikTok",d:"0:18",p:"buds",c:["#0d0f1a","#1f2a4a","#f2f2f2","#7cf0ff"],hook:"صوت ولا في السينما",b1:"بطارية 30 ساعة",b2:"ضمان سنة",price:"1,299 ج.م",cta:"اطلب دلوقتي",rtl:1,brief:"Egyptian-dialect UGC ad for tech accessories.",dec:["Sound-on hook: bass drop at 0.5s","Fast 0.7s average shot length","Warranty claim as social proof"]},
- {n:"Atlas — argan oil",m:"Morocco · France",k:"Product",f:"4:5 · Instagram",d:"0:15",p:"bottle",c:["#f4ecd8","#e2c98f","#b9772c","#2f4a2a"],hook:"100% Argan pur",b1:"Pressé à froid",b2:"Cheveux & peau",price:"149 DH",cta:"Commander",brief:"Natural cosmetics ad, French copy.",dec:["Macro pour shot as the hook","Earthy grade","Ingredient callouts as text pops"]},
- {n:"Volt — smartwatch",m:"UAE · KSA",k:"Promo",f:"9:16 · Snapchat",d:"0:10",p:"watch",c:["#050505","#1b1b1b","#2b2b2b","#b8f5d0"],hook:"White Friday",b1:"Up to 50% off",b2:"Ends Sunday",price:"AED 299",cta:"Swipe up",brief:"Short-countdown sale ad for White Friday.",dec:["10s cut for Snapchat's short attention span","Countdown graphic built in Essential Graphics","Bilingual end card, Arabic + English"]}
-];
-const KINDS=["All","UGC","Product","Promo"];let cur="All";
-const SEG=[{n:"V1",c:[[0,3,"Hook","#b8f5d0","The first 2–3 seconds decide if anyone watches. Movement, a question or a bold claim, with the product on screen immediately."],[3,5,"Problem","#ffd8a8","Name the pain the customer already feels. Short, relatable, in their dialect."],[5,10,"Demo","#c9d6ff","Show the product working: close-ups, hands, before/after. This is where people decide to trust it."],[10,12,"Proof","#ffc9de","Reviews, numbers of orders, a creator reaction. Social proof sells harder than features."],[12,15,"Offer + CTA","#ffffff","Price, discount, free delivery or cash on delivery, and one clear action. Held long enough to read."]]},
- {n:"T1",c:[[0,15,"Captions: AR / FR / EN","#e9e9ec","Most people watch muted. Every line is captioned, Arabic set right-to-left, synced by hand where auto-captions fail."]]},
- {n:"A1",w:1,c:[[0,15,"Music + voiceover","","Trending audio or licensed music, ducked under the voiceover. Cuts land on the beat."]]}];
+ {n:"Oud Noir",m:["sa"],k:"Product",f:"9:16 · Snapchat",d:"0:15",p:"bottle",c:["#1a1208","#4a3214","#c9a24a","#f5d68a"],hook:"عطر يدوم 24 ساعة",b1:"عود فاخر",b2:"هدية مثالية",price:"189 ر.س",cta:"اطلب الآن",rtl:1,
+  br:["Luxury oud launch for Saudi Snapchat.","Lancement d'un oud de luxe sur Snapchat en Arabie saoudite.","إطلاق عطر عود فاخر على سناب شات في السعودية."],hk:["عطر يدوم 24 ساعة","وش سر هالعطر؟","هديتك جاهزة"],
+  dc:[["Gold light sweep on the bottle in the first second","Arabic captions right-to-left, large and centred","Price and CTA held for the last 3 seconds"],["Reflet doré sur le flacon dès la première seconde","Sous-titres arabes de droite à gauche, grands et centrés","Prix et CTA tenus les 3 dernières secondes"],["لمعة ذهبية على الزجاجة في أول ثانية","ترجمة عربية كبيرة في الوسط","السعر وزر الطلب آخر 3 ثوانٍ"]]},
+ {n:"Glow C",m:["ae"],k:"UGC",f:"9:16 · TikTok",d:"0:20",p:"dropper",c:["#fde4d0","#f6b48a","#f08a3c","#0b0b0c"],hook:"Glow in 7 days?",b1:"Vitamin C 15%",b2:"Dermatologist tested",price:"AED 129",cta:"Shop now",
+  br:["Creator-style vitamin C serum ad, English-first for the UAE.","Pub sérum vitamine C style créatrice, en anglais pour les Émirats.","إعلان سيروم فيتامين C بأسلوب صانعة محتوى، بالإنجليزية للإمارات."],hk:["Glow in 7 days?","I stopped wearing foundation","This is why my skin changed"],
+  dc:[["Question hook straight to camera","Before/after split at second 8","Word-by-word animated captions"],["Hook en question face caméra","Avant/après en split à la 8e seconde","Sous-titres animés mot par mot"],["هوك بسؤال مباشر للكاميرا","مقارنة قبل وبعد في الثانية 8","ترجمة متحركة كلمة بكلمة"]]},
+ {n:"Noor Abayas",m:["sa","kw"],k:"Promo",f:"9:16 · Reels",d:"0:15",p:"abaya",c:["#efe7dc","#cdbfae","#1d1b1a","#8c6a3d"],hook:"تشكيلة رمضان",b1:"قماش ناعم",b2:"مقاسات لكل الأجسام",price:"-30%",cta:"تسوقي الآن",rtl:1,
+  br:["Ramadan abaya collection drop with a discount.","Lancement d'une collection d'abayas pour le Ramadan, avec remise.","إطلاق تشكيلة عبايات رمضان مع خصم."],hk:["تشكيلة رمضان","العباية اللي الكل يسأل عنها","خصم 30% لين العيد"],
+  dc:[["Cuts on the beat of a soft track","Fabric close-ups slowed to 50%","Offer badge animated in at 12s"],["Coupes sur le rythme d'une musique douce","Gros plans tissu ralentis à 50 %","Badge promo animé à 12 s"],["قطع على إيقاع موسيقى هادئة","لقطات قريبة للقماش بسرعة 50%","شارة الخصم تظهر عند الثانية 12"]]},
+ {n:"Stride",m:["ma"],k:"Product",f:"9:16 · Facebook",d:"0:12",p:"shoe",c:["#e8f3ff","#a8cffa","#ff4d4d","#0b0b0c"],hook:"Léger comme l'air",b1:"Semelle amortie",b2:"Livraison gratuite",price:"499 DH",cta:"Paiement à la livraison",
+  br:["Running shoe ad in French for Moroccan cash-on-delivery buyers.","Pub chaussure de running en français pour les acheteurs marocains en paiement à la livraison.","إعلان حذاء رياضي بالفرنسية للمشترين في المغرب بالدفع عند الاستلام."],hk:["Léger comme l'air","Tes pieds vont te remercier","499 DH, livraison offerte"],
+  dc:[["Product spins in on a speed ramp","Free delivery and COD stated twice","Short 12s cut for the Facebook feed"],["Le produit arrive en rotation avec un speed ramp","Livraison gratuite et paiement à la livraison répétés deux fois","Format court de 12 s pour le fil Facebook"],["المنتج يدخل بدوران مع تسريع","التوصيل المجاني والدفع عند الاستلام مرتين","نسخة قصيرة 12 ثانية لفيسبوك"]]},
+ {n:"Barka Dates",m:["tn"],k:"Promo",f:"1:1 + 9:16 · Facebook",d:"0:15",p:"box",c:["#2a1a10","#5a3520","#c98a3a","#f3e2b8"],hook:"هدية رمضان",b1:"دقلة نور",b2:"توصيل لكل الولايات",price:"65 DT",cta:"اطلب توا",rtl:1,
+  br:["Ramadan dates gift box for Tunisian shoppers ordering by Messenger.","Coffret de dattes pour le Ramadan, clients tunisiens qui commandent par Messenger.","علبة تمور هدية رمضان لزبائن تونس يطلبون عبر ماسنجر."],hk:["هدية رمضان","أحلى دقلة في تونس","65 دينار وتوصل لدارك"],
+  dc:[["Warm grade for the iftar mood","Tunisian dialect on the call to action","Square version for the Facebook feed"],["Étalonnage chaud, ambiance ftour","Dialecte tunisien sur l'appel à l'action","Version carrée pour le fil Facebook"],["تلوين دافئ بأجواء الإفطار","لهجة تونسية في زر الطلب","نسخة مربعة لفيسبوك"]]},
+ {n:"Pulse Buds",m:["eg"],k:"UGC",f:"9:16 · TikTok",d:"0:18",p:"buds",c:["#0d0f1a","#1f2a4a","#f2f2f2","#7cf0ff"],hook:"صوت ولا في السينما",b1:"بطارية 30 ساعة",b2:"ضمان سنة",price:"1,299 ج.م",cta:"اطلب دلوقتي",rtl:1,
+  br:["Egyptian-dialect UGC ad for wireless earbuds.","Pub UGC en dialecte égyptien pour des écouteurs sans fil.","إعلان UGC باللهجة المصرية لسماعات لاسلكية."],hk:["صوت ولا في السينما","جربتها أسبوع وده رأيي","بطارية بتقعد يومين"],
+  dc:[["Sound-on hook: bass drop at 0.5s","Fast cuts, about 0.7s per shot","Warranty used as the trust signal"],["Hook sonore : drop de basse à 0,5 s","Coupes rapides, environ 0,7 s par plan","La garantie comme signal de confiance"],["هوك صوتي: ضربة باص عند نصف ثانية","قطع سريع، حوالي 0.7 ثانية للقطة","الضمان كإشارة ثقة"]]},
+ {n:"Atlas Argan",m:["ma","fr"],k:"Product",f:"4:5 · Instagram",d:"0:15",p:"bottle",c:["#f4ecd8","#e2c98f","#b9772c","#2f4a2a"],hook:"100% Argan pur",b1:"Pressé à froid",b2:"Cheveux & peau",price:"149 DH",cta:"Commander",
+  br:["Natural argan oil ad with French copy.","Pub huile d'argan naturelle, textes en français.","إعلان زيت أرغان طبيعي بنصوص فرنسية."],hk:["100% Argan pur","Le secret des cheveux marocains","Une goutte suffit"],
+  dc:[["Macro pour shot as the hook","Earthy, warm grade","Ingredient callouts as text pops"],["Plan macro du versement en hook","Étalonnage chaud et terreux","Ingrédients mis en avant en textes animés"],["لقطة ماكرو للسكب كهوك","تلوين ترابي دافئ","المكونات كنصوص قافزة"]]},
+ {n:"Volt Watch",m:["ae","sa"],k:"Promo",f:"9:16 · Snapchat",d:"0:10",p:"watch",c:["#050505","#1b1b1b","#2b2b2b","#b8f5d0"],hook:"White Friday",b1:"Up to 50% off",b2:"Ends Sunday",price:"AED 299",cta:"Swipe up",
+  br:["Short countdown sale ad for White Friday.","Pub courte avec compte à rebours pour le White Friday.","إعلان قصير بعد تنازلي للجمعة البيضاء."],hk:["White Friday","Your watch is 50% off","Last 48 hours"],
+  dc:[["10s cut for Snapchat attention spans","Countdown built in Essential Graphics","Bilingual Arabic + English end card"],["Montage de 10 s adapté à Snapchat","Compte à rebours fait dans Essential Graphics","Carton final bilingue arabe + anglais"],["مونتاج 10 ثوانٍ يناسب سناب شات","عد تنازلي مصمم في Essential Graphics","بطاقة نهاية بالعربية والإنجليزية"]]}];
+const DELIV=[["9:16 master + 1:1 + 16:9","3 hook versions","Captions burned in + SRT file"],["Master 9:16 + 1:1 + 16:9","3 versions de hook","Sous-titres incrustés + fichier SRT"],["نسخة 9:16 + 1:1 + 16:9","3 نسخ هوك","ترجمة مدمجة + ملف SRT"]];
+// hook lab nouns: [noun, b1, b2] per lang
+const LABP=[
+ {i:0,en:["a perfume that lasts all day","Rich oud","Gift-ready box"],fr:["un parfum qui tient toute la journée","Oud intense","Coffret cadeau"],ar:["عطر يدوم طول اليوم","عود فاخر","علبة هدية"],pr:["SAR 189","189 SAR","189 ر.س"]},
+ {i:1,en:["a serum that actually works","Vitamin C 15%","Tested by dermatologists"],fr:["un sérum qui marche vraiment","Vitamine C 15 %","Testé par des dermatologues"],ar:["سيروم يعطي نتيجة فعلاً","فيتامين C ‏15%","مُختبر من أطباء جلد"],pr:["AED 129","129 AED","129 د.إ"]},
+ {i:3,en:["running shoes that feel like nothing","Cushioned sole","Free delivery"],fr:["des baskets ultra légères","Semelle amortie","Livraison gratuite"],ar:["حذاء رياضي خفيف","نعل مريح","توصيل مجاني"],pr:["MAD 499","499 DH","499 درهم"]},
+ {i:5,en:["earbuds with real bass","30h battery","1-year warranty"],fr:["des écouteurs avec de vraies basses","30 h d'autonomie","Garantie 1 an"],ar:["سماعات بصوت قوي","بطارية 30 ساعة","ضمان سنة"],pr:["EGP 1,299","1 299 EGP","1,299 ج.م"]},
+ {i:4,en:["the perfect Ramadan gift","Premium Deglet Nour","Delivered nationwide"],fr:["le cadeau parfait pour le Ramadan","Deglet Nour premium","Livraison partout"],ar:["أحلى هدية لرمضان","دقلة نور ممتازة","توصيل لكل البلاد"],pr:["65 TND","65 DT","65 د.ت"]}];
+const HOOKT={q:{en:"Looking for {n}?",fr:"Vous cherchez {n} ?",ar:"تدور على {n}؟"},p:{en:"Tired of products that don't deliver?",fr:"Marre des produits qui déçoivent ?",ar:"تعبت من منتجات ما تنفع؟"},o:{en:"-30% today only",fr:"-30 % aujourd'hui seulement",ar:"خصم 30% اليوم فقط"},s:{en:"Nobody talks about this…",fr:"Personne n'en parle…",ar:"محد يتكلم عن هذا…"}};
+const CTA={en:"Order now",fr:"Commander",ar:"اطلب الآن"};
+const SEG=[
+ {n:"V1",c:[[0,3,["Hook","Hook","الهوك"],"#b8f5d0",["The first 2–3 seconds decide if anyone watches. Movement, a question or a bold claim, with the product on screen immediately.","Les 2–3 premières secondes décident si on regarde. Du mouvement, une question ou une promesse forte, avec le produit à l'écran tout de suite.","أول 2–3 ثوانٍ تحدد إذا أحد سيشاهد. حركة أو سؤال أو وعد قوي، والمنتج على الشاشة فوراً."]],
+  [3,5,["Problem","Problème","المشكلة"],"#ffd8a8",["Name the pain the customer already feels. Short, relatable, in their dialect.","Nommer la douleur que le client ressent déjà. Court, parlant, dans son dialecte.","ذكر المشكلة التي يعيشها الزبون. قصيرة وقريبة وبلهجته."]],
+  [5,10,["Demo","Démo","العرض"],"#c9d6ff",["Show the product working: close-ups, hands, before/after. This is where people decide to trust it.","Montrer le produit en action : gros plans, mains, avant/après. C'est là que la confiance se crée.","إظهار المنتج وهو يعمل: لقطات قريبة، أيادٍ، قبل وبعد. هنا تُبنى الثقة."]],
+  [10,12,["Proof","Preuve","الدليل"],"#ffc9de",["Reviews, a creator reaction, a guarantee. Social proof sells harder than features.","Avis, réaction d'un créateur, garantie. La preuve sociale vend mieux que les caractéristiques.","تقييمات، رد فعل صانع محتوى، ضمان. الدليل الاجتماعي يبيع أكثر من المواصفات."]],
+  [12,15,["Offer + CTA","Offre + CTA","العرض + زر الطلب"],"#ffffff",["Price, discount, free delivery or cash on delivery, and one clear action. Held long enough to read.","Prix, remise, livraison gratuite ou paiement à la livraison, et une seule action claire. Assez long pour être lu.","السعر، الخصم، التوصيل المجاني أو الدفع عند الاستلام، وإجراء واحد واضح. يبقى وقتاً كافياً للقراءة."]]]},
+ {n:"T1",c:[[0,15,["Captions AR / FR / EN","Sous-titres AR / FR / EN","ترجمة AR / FR / EN"],"#e9e9ec",["Most people watch muted. Every line is captioned; Arabic is set right-to-left and synced by hand where auto-captions fail.","La plupart regardent sans le son. Chaque ligne est sous-titrée ; l'arabe est calé à la main quand l'auto-sous-titrage échoue.","أغلب الناس يشاهدون بدون صوت. كل جملة مترجمة، والعربية مضبوطة يدوياً حين تفشل الترجمة التلقائية."]]]},
+ {n:"A1",w:1,c:[[0,15,["Music + voiceover","Musique + voix off","موسيقى + تعليق صوتي"],"",["Trending audio or licensed music, ducked under the voiceover. Cuts land on the beat.","Son tendance ou musique sous licence, baissée sous la voix off. Les coupes tombent sur le rythme.","صوت رائج أو موسيقى مرخصة، منخفضة تحت التعليق. القطع على الإيقاع."]]]}];
+const PACKS=[[1,["Single ad","Pub unique","إعلان واحد"],["To test me on one product","Pour me tester sur un produit","لتجربتي على منتج واحد"],[["1 ad up to 30s","3 hook versions","2 revisions"],["1 pub jusqu'à 30 s","3 versions de hook","2 retouches"],["إعلان واحد حتى 30 ثانية","3 نسخ هوك","تعديلان"]]],
+ [8,["Growth","Croissance","النمو"],["For stores testing creatives weekly","Pour les boutiques qui testent chaque semaine","للمتاجر التي تختبر إعلانات كل أسبوع"],[["8 ads per month","All formats included","Priority turnaround"],["8 pubs par mois","Tous les formats inclus","Délais prioritaires"],["8 إعلانات في الشهر","كل المقاسات","أولوية في التسليم"]],1],
+ [20,["Scale","Scale","التوسع"],["For brands running ads every day","Pour les marques qui diffusent chaque jour","للعلامات التي تنشر إعلانات يومياً"],[["20 ads per month","3 languages included","Dedicated weekly slot"],["20 pubs par mois","3 langues incluses","Créneau hebdo dédié"],["20 إعلان في الشهر","3 لغات","موعد أسبوعي مخصص"]]]];
+const PTXT=[["/ month","/ mois","/ شهرياً"],["Choose","Choisir","اختر"],["Most popular","Le plus choisi","الأكثر طلباً"]];
+const STEPS=[["Hour 0","Heure 0","الساعة 0",["Brief","Brief","الملخص"],["Product, audience, market, offer and platform.","Produit, cible, marché, offre et plateforme.","المنتج، الجمهور، السوق، العرض والمنصة."]],["Hour 4","Heure 4","الساعة 4",["Hooks first","Les hooks d'abord","الهوك أولاً"],["Three options for the first 2 seconds, before cutting the rest.","Trois options pour les 2 premières secondes, avant de monter le reste.","ثلاث خيارات لأول ثانيتين قبل مونتاج الباقي."]],["Hour 24","Heure 24","الساعة 24",["First cut","Premier montage","النسخة الأولى"],["Full edit with music, captions and offer card, shared for review.","Montage complet avec musique, sous-titres et offre, partagé pour validation.","مونتاج كامل بالموسيقى والترجمة وبطاقة العرض للمراجعة."]],["Hour 48","Heure 48","الساعة 48",["Final + versions","Final + versions","النهائي + النسخ"],["Revisions, then exports in every format and language.","Retouches, puis exports dans chaque format et langue.","التعديلات ثم التصدير بكل المقاسات واللغات."]]];
+const FAQ=[[["How do I send you footage?","Comment vous envoyer les rushs ?","كيف أرسل لك اللقطات؟"],["Google Drive, WeTransfer or Dropbox link. Phone footage is fine: I handle the grade and stabilisation.","Lien Google Drive, WeTransfer ou Dropbox. Les vidéos de téléphone suffisent : je m'occupe de l'étalonnage et de la stabilisation.","رابط Google Drive أو WeTransfer أو Dropbox. تصوير الهاتف يكفي: أتكفل بالتلوين والتثبيت."]],
+ [["Can you write the hooks and captions?","Pouvez-vous écrire les hooks et sous-titres ?","هل تكتب الهوك والترجمة؟"],["Yes. I propose hooks for every ad and write captions in Arabic (Gulf, Egyptian or Maghreb tone), French and English.","Oui. Je propose des hooks pour chaque pub et j'écris les sous-titres en arabe (ton du Golfe, égyptien ou maghrébin), français et anglais.","نعم. أقترح هوك لكل إعلان وأكتب الترجمة بالعربية (خليجي، مصري أو مغاربي) والفرنسية والإنجليزية."]],
+ [["How many revisions?","Combien de retouches ?","كم تعديل؟"],["Two rounds per ad are included. Small text or price changes don't count.","Deux séries de retouches par pub sont incluses. Les petits changements de texte ou de prix ne comptent pas.","جولتا تعديل لكل إعلان. تغييرات النص أو السعر الصغيرة لا تُحسب."]],
+ [["Do you work with project files?","Travaillez-vous avec les fichiers projet ?","هل تسلّم ملفات المشروع؟"],["On request I deliver the Premiere Pro project with organised bins, so your team can make updates later.","Sur demande, je livre le projet Premiere Pro avec des chutiers organisés, pour que votre équipe puisse faire des mises à jour.","عند الطلب أسلم مشروع بريمير برو منظماً ليتمكن فريقك من التعديل لاحقاً."]],
+ [["Are you open to a full-time role?","Êtes-vous ouvert à un poste à temps plein ?","هل أنت متاح لوظيفة بدوام كامل؟"],["Yes, remote or in Tunis. I'm happy to do a paid test edit first.","Oui, en remote ou à Tunis. Je peux d'abord faire un test de montage rémunéré.","نعم، عن بُعد أو في تونس. يسعدني إنجاز مونتاج تجريبي مدفوع أولاً."]],
+ [["How do I pay?","Comment payer ?","كيف الدفع؟"],["Bank transfer, Wise or PayPal. 50% upfront for new clients, the rest on delivery.","Virement, Wise ou PayPal. 50 % d'acompte pour les nouveaux clients, le reste à la livraison.","تحويل بنكي أو Wise أو PayPal. 50% مقدماً للزبائن الجدد والباقي عند التسليم."]]];
 
-const fontAR='"Cairo",sans-serif',fontL='"Space Grotesk",sans-serif';
+let L="en";try{const s=localStorage.getItem("kb-lang");if(T[s])L=s}catch(e){}
+const LI=()=>({en:0,fr:1,ar:2})[L];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+
+/* ===== canvas ads ===== */
 function rr(x,a,b,w,h,r){x.beginPath();x.roundRect?x.roundRect(a,b,w,h,r):x.rect(a,b,w,h)}
 function product(x,w,h,t,a){const P=a.c[2],cx=w/2,cy=h*.52+Math.sin(t*2)*h*.01,s=w*.32;x.save();x.translate(cx,cy);x.rotate(Math.sin(t*1.2)*.05);
  x.fillStyle="rgba(0,0,0,.25)";x.beginPath();x.ellipse(0,s*1.25,s*.8,s*.12,0,0,7);x.fill();x.fillStyle=P;
@@ -209,45 +384,117 @@ function product(x,w,h,t,a){const P=a.c[2],cx=w/2,cy=h*.52+Math.sin(t*2)*h*.01,s
  if(a.p==="box"){rr(x,-s*.9,-s*.4,s*1.8,s*1.2,8);x.fill();x.fillStyle=a.c[3];x.fillRect(-s*.1,-s*.4,s*.2,s*1.2);x.fillRect(-s*.9,s*.05,s*1.8,s*.16);x.fillStyle="#5a2e14";for(let i=0;i<5;i++){x.beginPath();x.ellipse(-s*.6+i*s*.3,-s*.55-Math.abs(Math.sin(t*3+i))*s*.15,s*.1,s*.16,0,0,7);x.fill()}}
  if(a.p==="buds"){rr(x,-s*.7,-s*.2,s*1.4,s*.9,s*.4);x.fill();for(const k of[-1,1]){x.fillStyle="#fff";x.beginPath();x.arc(k*s*.35,-s*.55+Math.sin(t*3+k)*s*.06,s*.2,0,7);x.fill();x.fillRect(k*s*.35-s*.05,-s*.5,s*.1,s*.35)}x.fillStyle=a.c[3];x.fillRect(-s*.08,s*.2,s*.16,s*.05)}
  if(a.p==="watch"){x.fillStyle="#444";x.fillRect(-s*.25,-s*1.2,s*.5,s*2.4);x.fillStyle=P;rr(x,-s*.55,-s*.65,s*1.1,s*1.3,s*.25);x.fill();x.strokeStyle=a.c[3];x.lineWidth=4;x.beginPath();x.arc(0,0,s*.3,-Math.PI/2,-Math.PI/2+((t%4)/4)*Math.PI*2);x.stroke()}
- x.restore();x.fillStyle="rgba(255,255,255,.18)";x.save();x.beginPath();x.rect(0,h*.3,w,h*.5);x.clip();const sx=((t*.6)%1.6-.3)*w;x.beginPath();x.moveTo(sx,h*.3);x.lineTo(sx+w*.12,h*.3);x.lineTo(sx-w*.05,h*.8);x.lineTo(sx-w*.17,h*.8);x.fill();x.restore()}
-function ad(x,w,h,t,a){const L=6,ph=t%L,g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,a.c[0]);g.addColorStop(1,a.c[1]);x.fillStyle=g;x.fillRect(0,0,w,h);
- product(x,w,h,t,a);const dark=parseInt(a.c[0].slice(1,3),16)<128,ink=dark?"#fff":"#0b0b0c",F=a.rtl?fontAR:fontL;x.direction=a.rtl?"rtl":"ltr";x.textAlign="center";
- x.fillStyle="rgba(255,255,255,.35)";x.fillRect(w*.05,h*.025,w*.9,3);x.fillStyle="#fff";x.fillRect(w*.05,h*.025,w*.9*(ph/L),3);
- const hk=Math.min(1,ph*3);x.globalAlpha=ph<2.2?hk:1;x.fillStyle=ink;x.font=`800 ${w*.095|0}px ${F}`;x.fillText(a.hook,w/2,h*.15+(1-hk)*10);x.globalAlpha=1;
- const chip=(txt,y,on)=>{if(!on)return;x.font=`700 ${w*.058|0}px ${F}`;const tw=x.measureText(txt).width+w*.08;x.fillStyle=a.c[3];rr(x,w/2-tw/2,y-w*.065,tw,w*.1,w*.05);x.fill();x.fillStyle=parseInt(a.c[3].slice(1,3),16)>150?"#0b0b0c":"#fff";x.fillText(txt,w/2,y+w*.01)};
- chip(a.b1,h*.24,ph>1.8&&ph<4.2);chip(a.b2,h*.31,ph>2.6&&ph<4.2);
- if(ph>=4){x.fillStyle="rgba(0,0,0,.55)";x.fillRect(0,h*.76,w,h*.24);x.fillStyle="#fff";x.font=`800 ${w*.11|0}px ${F}`;x.fillText(a.price,w/2,h*.85);x.font=`700 ${w*.06|0}px ${F}`;const tw=Math.min(w*.86,x.measureText(a.cta).width+w*.12);x.fillStyle="#b8f5d0";rr(x,w/2-tw/2,h*.885,tw,h*.06,h*.03);x.fill();x.fillStyle="#0b0b0c";x.fillText(a.cta,w/2,h*.925)}
- else{x.font=`600 ${w*.05|0}px ${F}`;x.fillStyle="rgba(0,0,0,.5)";const cap=ph<2?a.hook:a.b1;const tw=x.measureText(cap).width+w*.06;rr(x,w/2-tw/2,h*.85,tw,h*.05,6);x.fill();x.fillStyle="#fff";x.fillText(cap,w/2,h*.885)}
+ x.restore()}
+function sweep(x,w,h,t){x.save();x.fillStyle="rgba(255,255,255,.18)";x.beginPath();x.rect(0,h*.3,w,h*.5);x.clip();const sx=((t*.6)%1.6-.3)*w;x.beginPath();x.moveTo(sx,h*.3);x.lineTo(sx+w*.12,h*.3);x.lineTo(sx-w*.05,h*.8);x.lineTo(sx-w*.17,h*.8);x.fill();x.restore()}
+function fitText(x,txt,max,size,F,wt){let s=size;x.font=`${wt} ${s|0}px ${F}`;while(x.measureText(txt).width>max&&s>8){s*=.92;x.font=`${wt} ${s|0}px ${F}`}}
+function hookText(x,txt,w,y,F,ink){const sz=w*.095;x.font=`800 ${sz|0}px ${F}`;if(x.measureText(txt).width<=w*.9){x.fillStyle=ink;x.fillText(txt,w/2,y);return}
+ const ws=txt.split(" ");let best=1,bd=1e9;for(let i=1;i<ws.length;i++){const d=Math.abs(x.measureText(ws.slice(0,i).join(" ")).width-x.measureText(ws.slice(i).join(" ")).width);if(d<bd){bd=d;best=i}}
+ const l1=ws.slice(0,best).join(" "),l2=ws.slice(best).join(" ");let s2=sz*.85;x.font=`800 ${s2|0}px ${F}`;while(Math.max(x.measureText(l1).width,x.measureText(l2).width)>w*.9&&s2>8){s2*=.92;x.font=`800 ${s2|0}px ${F}`}
+ x.fillStyle=ink;x.fillText(l1,w/2,y-s2*.55);x.fillText(l2,w/2,y+s2*.6)}
+function ad(x,w,h,t,a){const LP=6,ph=t%LP,g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,a.c[0]);g.addColorStop(1,a.c[1]);x.fillStyle=g;x.fillRect(0,0,w,h);
+ product(x,w,h,t,a);sweep(x,w,h,t);const dark=parseInt(a.c[0].slice(1,3),16)<128,ink=dark?"#fff":"#0b0b0c",F=a.rtl?'Cairo,sans-serif':'"Space Grotesk",sans-serif';x.direction=a.rtl?"rtl":"ltr";x.textAlign="center";
+ x.fillStyle="rgba(255,255,255,.35)";x.fillRect(w*.05,h*.03,w*.9,3);x.fillStyle="#fff";x.fillRect(w*.05,h*.03,w*.9*(ph/LP),3);
+ const hk=Math.min(1,ph*3);x.globalAlpha=ph<2.2?hk:1;hookText(x,a.hook,w,h*.14+(1-hk)*10,F,ink);x.globalAlpha=1;
+ const chip=(txt,y,on)=>{if(!on)return;fitText(x,txt,w*.8,w*.058,F,700);const tw=x.measureText(txt).width+w*.08;x.fillStyle=a.c[3];rr(x,w/2-tw/2,y-w*.065,tw,w*.1,w*.05);x.fill();x.fillStyle=parseInt(a.c[3].slice(1,3),16)>150?"#0b0b0c":"#fff";x.fillText(txt,w/2,y+w*.01)};
+ chip(a.b1,h*.25,ph>1.8&&ph<4.2);chip(a.b2,h*.32,ph>2.6&&ph<4.2);
+ if(ph>=4){x.fillStyle="rgba(0,0,0,.55)";x.fillRect(0,h*.76,w,h*.24);x.fillStyle="#fff";fitText(x,a.price,w*.9,w*.11,F,800);x.direction="ltr";x.fillText(a.price,w/2,h*.85);x.direction=a.rtl?"rtl":"ltr";fitText(x,a.cta,w*.75,w*.06,F,700);const tw=x.measureText(a.cta).width+w*.12;x.fillStyle="#b8f5d0";rr(x,w/2-tw/2,h*.885,tw,h*.06,h*.03);x.fill();x.fillStyle="#0b0b0c";x.fillText(a.cta,w/2,h*.925)}
+ else{const cap=ph<2?a.hook:a.b1;fitText(x,cap,w*.84,w*.05,F,600);x.fillStyle="rgba(0,0,0,.5)";const tw=x.measureText(cap).width+w*.06;rr(x,w/2-tw/2,h*.85,tw,h*.05,6);x.fill();x.fillStyle="#fff";x.fillText(cap,w/2,h*.885)}
  x.direction="ltr"}
 function fit(c){const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);c.width=Math.max(1,r.width*d|0);c.height=Math.max(1,r.height*d|0);return c.getContext("2d")}
 
-const heroC=[...document.querySelectorAll(".phone canvas")].map(c=>({c,x:fit(c),a:ADS[+c.dataset.a],v:true,o:+c.dataset.a*1.7}));
-const fEl=document.getElementById("f"),gEl=document.getElementById("grid");let live=[];
-const io=new IntersectionObserver(es=>es.forEach(e=>{for(const l of[...live,...heroC])if(l.c===e.target)l.v=e.isIntersecting}));heroC.forEach(l=>io.observe(l.c));
-function renderF(){fEl.innerHTML=KINDS.map(k=>`<button aria-pressed="${k===cur}" data-k="${k}">${k}</button>`).join("")}
-function renderG(){gEl.innerHTML=ADS.map((a,i)=>cur!=="All"&&a.k!==cur?"":`<article class="card" tabindex="0" data-i="${i}"><div class="ph9"><span class="spec">Spec ad · ${a.k}</span><canvas data-i="${i}"></canvas></div><h3>${a.n}</h3><div class="meta"><span>${a.m}</span><span>${a.f}</span><span>${a.d}</span></div></article>`).join("");
- live.forEach(l=>io.unobserve(l.c));live=[...gEl.querySelectorAll("canvas")].map(c=>({c,x:fit(c),a:ADS[+c.dataset.i],v:true,o:+c.dataset.i*.9}));live.forEach(l=>io.observe(l.c))}
-fEl.onclick=e=>{const b=e.target.closest("button");if(b){cur=b.dataset.k;renderF();renderG()}};
-const dlg=document.getElementById("dlg"),dc=document.getElementById("dc"),dt=document.getElementById("dt");let open=null;
-function show(i){const a=ADS[i];dt.innerHTML=`<h3 style="font-size:28px">${a.n}</h3><div class="meta"><span>Spec ad</span><span>${a.m}</span><span>${a.f}</span><span>${a.d}</span></div><p style="margin:14px 0 0"><b>Brief:</b> ${a.brief}</p><p style="margin:12px 0 0"><b>Editing decisions</b></p><ul>${a.dec.map(d=>`<li>${d}</li>`).join("")}</ul><p style="margin:12px 0 0;color:var(--mut);font-size:14px">Edited in Premiere Pro.</p>`;dlg.showModal();open={c:dc,x:fit(dc),a,o:0}}
-gEl.onclick=e=>{const c=e.target.closest(".card");if(c)show(+c.dataset.i)};
-gEl.onkeydown=e=>{if(e.key==="Enter"){const c=e.target.closest(".card");if(c)show(+c.dataset.i)}};
-document.getElementById("dx").onclick=()=>dlg.close();dlg.onclose=()=>open=null;dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+/* ===== sections ===== */
+const heroC=[...document.querySelectorAll(".hero canvas")].map(c=>({c,x:fit(c),a:()=>ADS[+c.dataset.a],v:true,o:+c.dataset.a*1.7}));
+let live=[],cur="all",open=null;
+const io=new IntersectionObserver(es=>es.forEach(e=>{for(const l of[...live,...heroC,...fixed])if(l.c===e.target)l.v=e.isIntersecting}));
+function renderGrid(){const t=T[L],li=LI();$("f").innerHTML=["all","UGC","Product","Promo"].map(k=>`<button aria-pressed="${k===cur}" data-k="${k}">${t[k]}</button>`).join("");
+ $("grid").innerHTML=ADS.map((a,i)=>cur!=="all"&&a.k!==cur?"":`<button class="card" data-i="${i}"><div class="ph9"><span class="spec">${t.spec} · ${t[a.k]}</span><canvas data-i="${i}"></canvas></div><h3>${a.n}</h3><div class="meta"><span>${a.m.map(m=>MK[m][li]).join(" · ")}</span><span>${a.f}</span><span>${a.d}</span></div></button>`).join("");
+ live.forEach(l=>io.unobserve(l.c));live=[...$("grid").querySelectorAll("canvas")].map(c=>({c,x:fit(c),a:()=>ADS[+c.dataset.i],v:true,o:+c.dataset.i*.9}));live.forEach(l=>io.observe(l.c))}
+$("f").onclick=e=>{const b=e.target.closest("button");if(b){cur=b.dataset.k;renderGrid()}};
+function show(i){const a=ADS[i],t=T[L],li=LI();$("dt").innerHTML=`<h3 style="font-size:28px">${a.n}</h3><div class="meta"><span>${t.spec}</span><span>${a.m.map(m=>MK[m][li]).join(" · ")}</span><span>${a.f}</span><span>${a.d}</span></div><h4>${t.dB}</h4><p style="margin:4px 0 0;color:var(--mut)">${a.br[li]}</p><h4>${t.dH}</h4><ol>${a.hk.map(h=>`<li dir="auto">${h}</li>`).join("")}</ol><h4>${t.dD}</h4><ul>${a.dc[li].map(d=>`<li>${d}</li>`).join("")}</ul><h4>${t.dL}</h4><ul>${DELIV[li].map(d=>`<li>${d}</li>`).join("")}</ul><p style="margin:16px 0 0;font-size:14px;color:var(--mut)">${t.dT}</p>`;$("dlg").showModal();open={c:$("dc"),x:fit($("dc")),a:()=>a,o:0,v:true}}
+$("grid").onclick=e=>{const c=e.target.closest(".card");if(c)show(+c.dataset.i)};
+$("dx").onclick=()=>$("dlg").close();$("dlg").onclose=()=>open=null;$("dlg").onclick=e=>{if(e.target===$("dlg"))$("dlg").close()};
 
-const pct=s=>s/15*100,ruler=document.getElementById("ruler"),lanes=document.getElementById("lanes"),insp=document.getElementById("insp");
-ruler.innerHTML=[0,3,5,10,12,15].map(s=>`<span style="left:${pct(s)}%">${s}s</span>`).join("");
-let sel="0,0";
-function renderT(){lanes.innerHTML=SEG.map((L,li)=>`<div class="track"><b>${L.n}</b><div class="lane">${L.c.map((c,ci)=>`<button class="clip${L.w?" wave":""}" aria-pressed="${sel===li+","+ci}" data-k="${li},${ci}" style="left:${pct(c[0])}%;width:calc(${pct(c[1]-c[0])}% - 3px);background:${c[3]||""}" title="${c[2]}">${c[2]}</button>`).join("")}</div></div>`).join("")+`<div class="tl" id="tl"></div>`;
- const [a,b]=sel.split(",").map(Number),c=SEG[a].c[b];insp.innerHTML=`<div><div class="sec">${c[0]}–${c[1]}s</div><span style="color:var(--mut)">Track ${SEG[a].n}</span></div><div><h3>${c[2]}</h3><p>${c[4]}</p></div>`}
-lanes.onclick=e=>{const b=e.target.closest(".clip");if(b){sel=b.dataset.k;renderT()}};
-renderF();renderG();renderT();
+// hook lab
+let lp=0,ls="q",ll="ar";
+function labAd(){const P=LABP[lp],base=ADS[P.i],n=P[ll],li=({en:0,fr:1,ar:2})[ll];return{...base,rtl:ll==="ar",hook:HOOKT[ls][ll].replace("{n}",n[0]),b1:n[1],b2:n[2],price:P.pr[li],cta:CTA[ll]}}
+function renderLab(){const t=T[L];$("lp").innerHTML=LABP.map((p,i)=>`<option value="${i}"${i===lp?" selected":""}>${ADS[p.i].n} · ${esc(p[L][0])}</option>`).join("");
+ $("ls").innerHTML=["q","p","o","s"].map(k=>`<button aria-pressed="${k===ls}" data-k="${k}">${t["s"+k]}</button>`).join("");
+ $("ll").innerHTML=[["ar","العربية"],["fr","Français"],["en","English"]].map(([k,n])=>`<button aria-pressed="${k===ll}" data-k="${k}">${n}</button>`).join("");
+ const w=t["w"+ls];$("why").innerHTML=`<h3>${w[0]}</h3><p>${w[1]}</p><ul>${t.wl.map(x=>`<li>${x}</li>`).join("")}</ul>`}
+$("lp").onchange=e=>{lp=+e.target.value;labT0=performance.now()};
+$("ls").onclick=e=>{const b=e.target.closest("button");if(b){ls=b.dataset.k;labT0=performance.now();renderLab()}};
+$("ll").onclick=e=>{const b=e.target.closest("button");if(b){ll=b.dataset.k;labT0=performance.now();renderLab()}};
+let labT0=0;const labC={c:$("labc"),x:fit($("labc")),v:true};
 
-document.getElementById("frm").onsubmit=e=>{e.preventDefault();document.getElementById("out").textContent="Thanks! This form isn't connected yet, so nothing was sent: please email instead."};
-const ro=new ResizeObserver(()=>{heroC.forEach(l=>l.x=fit(l.c));live.forEach(l=>l.x=fit(l.c));if(open)open.x=fit(dc)});ro.observe(document.body);
-let last=0;
-function frame(t){for(const l of[...heroC,...live])if(l.v)ad(l.x,l.c.width,l.c.height,t+l.o,l.a);if(open)ad(open.x,dc.width,dc.height,t,open.a);const tl=document.getElementById("tl");if(tl)tl.style.left=`calc(var(--g) + (100% - var(--g)) * ${((t/15)%1).toFixed(4)})`}
-function loop(ms){if(ms-last>40){last=ms;frame(ms/1000)}if(!RM)requestAnimationFrame(loop)}
-if(RM){const still=()=>requestAnimationFrame(()=>frame(4.6));still();fEl.addEventListener("click",still);const o=dlg.showModal.bind(dlg);dlg.showModal=()=>{o();still()};ro.observe(document.documentElement);document.fonts&&document.fonts.ready.then(still)}else requestAnimationFrame(loop);
+// before / after
+const baC={c:$("bac"),x:fit($("bac")),v:true};const fixed=[labC,baC];fixed.forEach(l=>io.observe(l.c));
+const oc1=document.createElement("canvas"),oc2=document.createElement("canvas");
+function drawBA(t){const w=baC.c.width,h=baC.c.height,x=baC.x,sp=+$("bai").value/100;if(!w)return;
+ for(const o of[oc1,oc2]){o.width=w;o.height=h}
+ const a={...ADS[3]},vw=h*9/16,vx=(w-vw)/2;
+ const e=oc2.getContext("2d");e.fillStyle="#0b0b0c";e.fillRect(0,0,w,h);const g=e.createRadialGradient(w/2,h/2,0,w/2,h/2,w*.6);g.addColorStop(0,"#1d2a3a");g.addColorStop(1,"#0b0b0c");e.fillStyle=g;e.fillRect(0,0,w,h);e.save();e.translate(vx,0);e.beginPath();e.rect(0,0,vw,h);e.clip();ad(e,vw,h,t%6<4?4.5:t,a);e.restore();
+ e.fillStyle="#fff";e.font=`700 ${h*.06|0}px "Space Grotesk"`;e.textAlign="left";e.fillText("STRIDE",w*.04,h*.92);
+ const r=oc1.getContext("2d");r.fillStyle="#2a2a2a";r.fillRect(0,0,w,h);r.save();r.translate(vx,0);r.beginPath();r.rect(0,0,vw,h);r.clip();r.fillStyle="#8a8781";r.fillRect(0,0,vw,h);r.fillStyle="#6f6b66";r.fillRect(0,h*.62,vw,h);r.translate(Math.sin(t*7)*3+vw*.08,Math.cos(t*5)*3+h*.06);r.rotate(.06);
+ product(r,vw,h,t,{...a,c:["#888","#777","#a0706b","#555"]});r.restore();r.fillStyle="rgba(255,255,255,.07)";r.fillRect(vx,0,vw,h);
+ r.fillStyle="rgba(255,255,255,.55)";r.font=`500 ${h*.035|0}px Inter`;r.textAlign="left";r.fillText("IMG_4821.MOV · 0:00:47",w*.04,h*.94);
+ x.drawImage(oc1,0,0);x.save();x.beginPath();x.rect(w*sp,0,w*(1-sp),h);x.clip();x.drawImage(oc2,0,0);x.restore();$("bar").style.left=`calc(${sp*100}% - 1px)`}
+
+// anatomy
+const pct=s=>s/15*100;let sel="0,0";
+$("ruler").innerHTML=[0,3,5,10,12,15].map(s=>`<span style="left:${pct(s)}%">${s}s</span>`).join("");
+function renderT(){const li=LI();$("lanes").innerHTML=SEG.map((S,si)=>`<div class="track"><b>${S.n}</b><div class="lane">${S.c.map((c,ci)=>`<button class="clip${S.w?" wave":""}" aria-pressed="${sel===si+","+ci}" data-k="${si},${ci}" style="left:${pct(c[0])}%;width:calc(${pct(c[1]-c[0])}% - 3px);background:${c[3]||""}" title="${c[2][li]}">${c[2][li]}</button>`).join("")}</div></div>`).join("")+`<div class="tl" id="tl"></div>`;
+ const [a,b]=sel.split(",").map(Number),c=SEG[a].c[b];$("insp").innerHTML=`<div><div class="sec">${c[0]}–${c[1]}s</div><span style="color:var(--mut)">Track ${SEG[a].n}</span></div><div><h3>${c[2][li]}</h3><p>${c[4][li]}</p></div>`}
+$("lanes").onclick=e=>{const b=e.target.closest(".clip");if(b){sel=b.dataset.k;renderT()}};
+
+// pricing
+function ppa(n){return PRICE.base*(n>=20?.8:n>=8?.9:1)}
+const money=v=>PRICE.cur+Math.round(v).toLocaleString("en");
+function renderPacks(){const li=LI();$("packs").innerHTML=PACKS.map(p=>`<div class="pack${p[4]?" hot":""}">${p[4]?`<span class="pm" style="font-weight:600">${PTXT[2][li]}</span>`:""}<h3>${p[1][li]}</h3><span class="pm">${p[2][li]}</span><div class="pr">${money(ppa(p[0])*p[0])}${p[0]>1?`<span class="pm" style="font-size:16px"> ${PTXT[0][li]}</span>`:""}</div><span class="pm">${money(ppa(p[0]))} ${T[L].per}</span><ul>${p[3][li].map(f=>`<li>${f}</li>`).join("")}</ul><a class="btn" href="#contact" data-pack="${p[0]}">${PTXT[1][li]}</a></div>`).join("")}
+$("packs").onclick=e=>{const b=e.target.closest("[data-pack]");if(b){$("ea").value=b.dataset.pack;calc();brief()}};
+let langs=["ar"],fmts=["9:16"];
+function renderEst(){$("elang").innerHTML=[["ar","العربية"],["fr","Français"],["en","English"]].map(([k,n])=>`<label><input type="checkbox" value="${k}"${langs.includes(k)?" checked":""}>${n}</label>`).join("");
+ $("efmt").innerHTML=["9:16","1:1","16:9","4:5"].map(k=>`<label><input type="checkbox" value="${k}"${fmts.includes(k)?" checked":""}>${k}</label>`).join("")}
+$("elang").onchange=()=>{langs=[...$("elang").querySelectorAll("input:checked")].map(i=>i.value);calc()};
+$("efmt").onchange=()=>{fmts=[...$("efmt").querySelectorAll("input:checked")].map(i=>i.value);calc()};
+$("ea").oninput=calc;$("erush").onchange=calc;
+let lastTotal=0;
+function calc(){const n=+$("ea").value,per=(ppa(n)+Math.max(0,langs.length-1)*PRICE.lang+Math.max(0,fmts.length-1)*PRICE.fmt)*($("erush").checked?1+PRICE.rush:1);lastTotal=per*n;
+ $("eav").textContent=n;$("etot").textContent=money(lastTotal);$("eper").textContent=`${money(per)} ${T[L].per} · ${n} × ${langs.length||1} · ${fmts.join(" ")||"9:16"}`}
+function brief(){const n=$("ea").value;$("tp").value="ads";$("msg").value=`${n} ads/month · ${langs.join("/")||"ar"} · ${fmts.join(", ")||"9:16"}${$("erush").checked?" · rush":""} · ~${money(lastTotal)}`}
+$("ego").onclick=brief;
+
+// process + faq + markets
+function renderMisc(){const li=LI();$("steps").innerHTML=STEPS.map(s=>`<li><time>${s[li]}</time><div><h3>${s[3][li]}</h3><p>${s[4][li]}</p></div></li>`).join("");
+ $("faql").innerHTML=FAQ.map(q=>`<details><summary>${q[0][li]}</summary><p>${q[1][li]}</p></details>`).join("");
+ $("mk").innerHTML=MKT.map(r=>`<tr><td>${r[0].split(" ").map(m=>MK[m][li]).join(" · ")}</td><td>${r[1].split("|")[li]}</td><td>${r[2]}</td></tr>`).join("");
+ const tps=[["ads","UGC / product ads","Pubs UGC / produit","إعلانات UGC / منتجات"],["promo","Promo campaign","Campagne promo","حملة تخفيضات"],["job","Full-time role","Poste à temps plein","وظيفة بدوام كامل"]],v=$("tp").value;$("tp").innerHTML=tps.map(o=>`<option value="${o[0]}">${o[li+1]}</option>`).join("");if(v)$("tp").value=v;
+ const nc=T[L].nocontact;$("cmail").innerHTML=CONTACT.email?`<a href="mailto:${esc(CONTACT.email)}">${esc(CONTACT.email)}</a>`:nc;$("cwa").innerHTML=CONTACT.whatsapp?`<a href="https://wa.me/${esc(CONTACT.whatsapp)}">+${esc(CONTACT.whatsapp)}</a>`:nc}
+function msgText(){return `${$("nm").value}\n${$("em").value}\n${$("tp").selectedOptions[0]?.text||""}\n\n${$("msg").value}`}
+$("frm").onsubmit=e=>{e.preventDefault();if(!CONTACT.email){alertNote();return}location.href=`mailto:${CONTACT.email}?subject=${encodeURIComponent("Video editing · "+$("nm").value)}&body=${encodeURIComponent(msgText())}`};
+$("fwa").onclick=()=>{if(!CONTACT.whatsapp){alertNote();return}window.open(`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(msgText())}`,"_blank","noopener")};
+function alertNote(){document.querySelector("#frm .note").textContent=T[L].nocontact}
+
+/* ===== language ===== */
+function setLang(l){L=l;try{localStorage.setItem("kb-lang",l)}catch(e){}const t=T[l];document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-t]").forEach(el=>{const v=t[el.dataset.t];if(typeof v==="string")el.textContent=v});
+ document.querySelectorAll("[data-tp]").forEach(el=>{el.placeholder=t[el.dataset.tp];el.setAttribute("aria-label",t[el.dataset.tp])});
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+ ll=l;renderGrid();renderLab();renderT();renderPacks();renderEst();renderMisc();calc();requestAnimationFrame(()=>{refit();frame(performance.now()/1000)})}
+document.querySelector(".lang").onclick=e=>{const b=e.target.closest("button");if(b)setLang(b.dataset.l)};
+
+/* ===== loop ===== */
+function refit(){heroC.forEach(l=>l.x=fit(l.c));live.forEach(l=>l.x=fit(l.c));fixed.forEach(l=>l.x=fit(l.c));if(open)open.x=fit(open.c)}
+const ro=new ResizeObserver(refit);ro.observe(document.body);
+function frame(t){for(const l of[...heroC,...live])if(l.v)ad(l.x,l.c.width,l.c.height,t+l.o,l.a());
+ if(open)ad(open.x,open.c.width,open.c.height,t,open.a());
+ if(labC.v)ad(labC.x,labC.c.width,labC.c.height,(performance.now()-labT0)/1000,labAd());
+ if(baC.v)drawBA(t);
+ const tl=$("tl");if(tl)tl.style.left=`calc(var(--g) + (100% - var(--g)) * ${((t/15)%1).toFixed(4)})`}
+let last=0;function loop(ms){if(ms-last>40){last=ms;frame(ms/1000)}requestAnimationFrame(loop)}
+$("bai").oninput=()=>drawBA(performance.now()/1000);
+setLang(L);
+if(RM){const still=()=>frame(4.6);["click","input","change"].forEach(ev=>document.addEventListener(ev,()=>requestAnimationFrame(still)));document.fonts&&document.fonts.ready.then(still);still()}
+else{requestAnimationFrame(loop);document.fonts&&document.fonts.ready.then(refit)}
 }
 </script>
 </body>
